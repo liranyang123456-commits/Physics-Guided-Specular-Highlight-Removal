@@ -1,0 +1,5 @@
+method,n,psnr,ssim,note
+neural_drm,0,34.501,0.979,literature:ICCV'25 SOTA
+dhan_shr,0,33.81,0.975,literature:MM'24
+tshrnet,0,25.575,0.933,literature:ICCV'23
+mvbrdf_shr,0,,,missing

@@ -1,0 +1,83 @@
+{
+  "run": "FTm_sshr",
+  "dataset": "sshr",
+  "recipe": "matched",
+  "config": {
+    "dataset": "sshr",
+    "run": "FTm_sshr",
+    "init": "/mnt/g/Physics-Guided-Specular-Highlight-Removal/05_\u6295\u7a3f\u540e\u5ef6\u4f38/\u5149\u5f3a\u54cd\u5e94\u5b66\u4e60\u5b9e\u9a8c_v1/outputs/R1_geo/best.pt",
+    "size": 256,
+    "recipe": "matched",
+    "steps": 1000,
+    "batch": 4,
+    "accum": 2,
+    "lr": 5e-05,
+    "lpips": 0.5,
+    "fft": 0.15,
+    "eval_every": 200,
+    "workers": 6,
+    "eval_batch": 8,
+    "mem_fraction": 0.55,
+    "eval_only": false,
+    "diag": true,
+    "eval_splits": "val,test",
+    "seed": 0,
+    "micro_batch": 2
+  },
+  "init_val": {
+    "n": 512,
+    "psnr": 30.087533788755536,
+    "ssim": 0.9256352566881105,
+    "input_psnr": 29.189390242099762,
+    "input_ssim": 0.9221204143832438,
+    "pred_gain": [
+      1.0334999561309814,
+      1.007099986076355,
+      0.9851999878883362
+    ],
+    "pred_offset": [
+      0.0003000000142492354,
+      9.999999747378752e-05,
+      0.0007999999797903001
+    ],
+    "input_gain": [
+      0.9726999998092651,
+      0.9225000143051147,
+      0.9065999984741211
+    ],
+    "pred_psnr_affine": 30.03897288814187,
+    "input_psnr_affine": 30.37491586431861
+  },
+  "val_best": {
+    "n": 512,
+    "psnr": 34.08247395977378,
+    "ssim": 0.9444850764703006,
+    "input_psnr": 29.189390242099762,
+    "input_ssim": 0.9221204143832438,
+    "step": 800
+  },
+  "test": {
+    "n": 2000,
+    "psnr": 33.72815099334717,
+    "ssim": 0.9489660321474075,
+    "input_psnr": 29.596552334308623,
+    "input_ssim": 0.9344882534146309,
+    "pred_gain": [
+      1.030400037765503,
+      1.0648000240325928,
+      1.0842000246047974
+    ],
+    "pred_offset": [
+      0.0008999999845400453,
+      0.0007999999797903001,
+      0.0010000000474974513
+    ],
+    "input_gain": [
+      0.960099995136261,
+      0.965399980545044,
+      0.9474999904632568
+    ],
+    "pred_psnr_affine": 33.54964761590958,
+    "input_psnr_affine": 30.412205581188203
+  }
+}

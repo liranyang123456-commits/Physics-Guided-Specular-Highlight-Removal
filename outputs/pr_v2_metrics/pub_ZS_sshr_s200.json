@@ -1,0 +1,31 @@
+{
+  "run": "ZS_sshr_s200",
+  "dataset": "sshr",
+  "recipe": null,
+  "config": {
+    "dataset": "sshr",
+    "run": "ZS_sshr_s200",
+    "init": "/mnt/g/Physics-Guided-Specular-Highlight-Removal/05_\u6295\u7a3f\u540e\u5ef6\u4f38/\u5149\u5f3a\u54cd\u5e94\u5b66\u4e60\u5b9e\u9a8c_v1/outputs/R1_geo/best.pt",
+    "size": 200,
+    "recipe": "full",
+    "steps": 6000,
+    "batch": 4,
+    "lr": 0.0002,
+    "lpips": 0.5,
+    "fft": 0.15,
+    "eval_every": 200,
+    "workers": 3,
+    "eval_batch": 4,
+    "mem_fraction": 0.12,
+    "eval_only": true,
+    "eval_splits": "val",
+    "seed": 0
+  },
+  "val": {
+    "n": 512,
+    "psnr": 30.528827611356974,
+    "ssim": 0.9305396259878762,
+    "input_psnr": 29.700127171352506,
+    "input_ssim": 0.9269775410648435
+  }
+}

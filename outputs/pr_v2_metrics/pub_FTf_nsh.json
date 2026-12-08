@@ -1,0 +1,81 @@
+{
+  "run": "FTf_nsh",
+  "dataset": "nsh",
+  "recipe": "full",
+  "config": {
+    "dataset": "nsh",
+    "run": "FTf_nsh",
+    "init": "/mnt/g/Physics-Guided-Specular-Highlight-Removal/05_\u6295\u7a3f\u540e\u5ef6\u4f38/\u5149\u5f3a\u54cd\u5e94\u5b66\u4e60\u5b9e\u9a8c_v1/outputs/R1_geo/best.pt",
+    "size": 256,
+    "recipe": "full",
+    "steps": 6000,
+    "batch": 2,
+    "lr": 0.0002,
+    "lpips": 0.5,
+    "fft": 0.15,
+    "eval_every": 200,
+    "workers": 6,
+    "eval_batch": 8,
+    "mem_fraction": 0.55,
+    "eval_only": false,
+    "diag": true,
+    "eval_splits": "val,test",
+    "seed": 0
+  },
+  "init_val": {
+    "n": 103,
+    "psnr": 29.328046076506087,
+    "ssim": 0.9522304158766293,
+    "input_psnr": 30.76627606327094,
+    "input_ssim": 0.9623782547932227,
+    "pred_gain": [
+      1.0449999570846558,
+      1.0636999607086182,
+      1.0728000402450562
+    ],
+    "pred_offset": [
+      -0.010599999688565731,
+      -0.017799999564886093,
+      -0.01730000041425228
+    ],
+    "input_gain": [
+      0.9954000115394592,
+      0.9976999759674072,
+      0.9962999820709229
+    ],
+    "pred_psnr_affine": 29.930519048450062,
+    "input_psnr_affine": 31.7996707471829
+  },
+  "val_best": {
+    "n": 103,
+    "psnr": 39.01315653902813,
+    "ssim": 0.9831271918074599,
+    "input_psnr": 30.76627606327094,
+    "input_ssim": 0.9623782547932227,
+    "step": 5800
+  },
+  "test": {
+    "n": 360,
+    "psnr": 41.500625435511274,
+    "ssim": 0.9875711707605256,
+    "input_psnr": 33.22150833341811,
+    "input_ssim": 0.9715895023610857,
+    "pred_gain": [
+      1.0019999742507935,
+      1.0011999607086182,
+      0.9991999864578247
+    ],
+    "pred_offset": [
+      -0.00019999999494757503,
+      -9.999999747378752e-05,
+      0.0005000000237487257
+    ],
+    "input_gain": [
+      1.000599980354309,
+      0.9991000294685364,
+      0.9976999759674072
+    ],
+    "pred_psnr_affine": 41.64338411225213,
+    "input_psnr_affine": 33.65874541600545
+  }
+}

@@ -13,3 +13,5 @@ paper_figures/figures/
 outputs/**/*.png
 outputs/**/*.log
 .pytest_cache/
+data/world_benchmark_hires/
+scripts/_probe_tmp.py

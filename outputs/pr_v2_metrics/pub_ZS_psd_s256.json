@@ -1,0 +1,31 @@
+{
+  "run": "ZS_psd_s256",
+  "dataset": "psd",
+  "recipe": null,
+  "config": {
+    "dataset": "psd",
+    "run": "ZS_psd_s256",
+    "init": "/mnt/g/Physics-Guided-Specular-Highlight-Removal/05_\u6295\u7a3f\u540e\u5ef6\u4f38/\u5149\u5f3a\u54cd\u5e94\u5b66\u4e60\u5b9e\u9a8c_v1/outputs/R1_geo/best.pt",
+    "size": 256,
+    "recipe": "full",
+    "steps": 6000,
+    "batch": 4,
+    "lr": 0.0002,
+    "lpips": 0.5,
+    "fft": 0.15,
+    "eval_every": 200,
+    "workers": 3,
+    "eval_batch": 4,
+    "mem_fraction": 0.12,
+    "eval_only": true,
+    "eval_splits": "val",
+    "seed": 0
+  },
+  "val": {
+    "n": 200,
+    "psnr": 28.10669850349426,
+    "ssim": 0.9522012001276017,
+    "input_psnr": 27.9863494682312,
+    "input_ssim": 0.9595263549685478
+  }
+}

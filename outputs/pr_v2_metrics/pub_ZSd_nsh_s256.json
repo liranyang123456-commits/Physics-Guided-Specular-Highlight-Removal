@@ -1,0 +1,49 @@
+{
+  "run": "ZSd_nsh_s256",
+  "dataset": "nsh",
+  "recipe": null,
+  "config": {
+    "dataset": "nsh",
+    "run": "ZSd_nsh_s256",
+    "init": "/mnt/g/Physics-Guided-Specular-Highlight-Removal/05_\u6295\u7a3f\u540e\u5ef6\u4f38/\u5149\u5f3a\u54cd\u5e94\u5b66\u4e60\u5b9e\u9a8c_v1/outputs/R1_geo/best.pt",
+    "size": 256,
+    "recipe": "full",
+    "steps": 6000,
+    "batch": 4,
+    "lr": 0.0002,
+    "lpips": 0.5,
+    "fft": 0.15,
+    "eval_every": 200,
+    "workers": 3,
+    "eval_batch": 4,
+    "mem_fraction": 0.2,
+    "eval_only": true,
+    "diag": true,
+    "eval_splits": "val",
+    "seed": 0
+  },
+  "val": {
+    "n": 103,
+    "psnr": 29.328099389678066,
+    "ssim": 0.9522306838081879,
+    "input_psnr": 30.76627606327094,
+    "input_ssim": 0.9623782547932227,
+    "pred_gain": [
+      1.0499999523162842,
+      1.0708999633789062,
+      1.0774999856948853
+    ],
+    "pred_offset": [
+      -0.014399999752640724,
+      -0.022600000724196434,
+      -0.0203000009059906
+    ],
+    "input_gain": [
+      0.9940999746322632,
+      0.9979000091552734,
+      0.9970999956130981
+    ],
+    "pred_psnr_affine": 30.441824292673648,
+    "input_psnr_affine": 31.914573715728462
+  }
+}

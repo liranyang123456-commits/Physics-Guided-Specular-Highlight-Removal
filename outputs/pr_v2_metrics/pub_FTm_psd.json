@@ -1,0 +1,83 @@
+{
+  "run": "FTm_psd",
+  "dataset": "psd",
+  "recipe": "matched",
+  "config": {
+    "dataset": "psd",
+    "run": "FTm_psd",
+    "init": "/mnt/g/Physics-Guided-Specular-Highlight-Removal/05_\u6295\u7a3f\u540e\u5ef6\u4f38/\u5149\u5f3a\u54cd\u5e94\u5b66\u4e60\u5b9e\u9a8c_v1/outputs/R1_geo/best.pt",
+    "size": 256,
+    "recipe": "matched",
+    "steps": 1000,
+    "batch": 4,
+    "accum": 2,
+    "lr": 5e-05,
+    "lpips": 0.5,
+    "fft": 0.15,
+    "eval_every": 200,
+    "workers": 6,
+    "eval_batch": 8,
+    "mem_fraction": 0.55,
+    "eval_only": false,
+    "diag": true,
+    "eval_splits": "val,test",
+    "seed": 0,
+    "micro_batch": 2
+  },
+  "init_val": {
+    "n": 200,
+    "psnr": 28.106706295013428,
+    "ssim": 0.9522011277079582,
+    "input_psnr": 27.9863494682312,
+    "input_ssim": 0.9595263549685478,
+    "pred_gain": [
+      1.0572999715805054,
+      1.054900050163269,
+      1.0479999780654907
+    ],
+    "pred_offset": [
+      -0.03669999912381172,
+      -0.028699999675154686,
+      -0.02930000051856041
+    ],
+    "input_gain": [
+      1.0089000463485718,
+      1.0026999711990356,
+      1.002500057220459
+    ],
+    "pred_psnr_affine": 28.942539911270142,
+    "input_psnr_affine": 29.75026473045349
+  },
+  "val_best": {
+    "n": 200,
+    "psnr": 33.22998176574707,
+    "ssim": 0.9772782376408577,
+    "input_psnr": 27.9863494682312,
+    "input_ssim": 0.9595263549685478,
+    "step": 800
+  },
+  "test": {
+    "n": 420,
+    "psnr": 30.644527503422328,
+    "ssim": 0.970682288351513,
+    "input_psnr": 27.755022471291678,
+    "input_ssim": 0.9623131390128817,
+    "pred_gain": [
+      0.9797999858856201,
+      0.9846000075340271,
+      0.9894999861717224
+    ],
+    "pred_offset": [
+      0.0203000009059906,
+      0.01730000041425228,
+      0.015200000256299973
+    ],
+    "input_gain": [
+      1.0144000053405762,
+      1.0061999559402466,
+      1.003000020980835
+    ],
+    "pred_psnr_affine": 31.17092961810884,
+    "input_psnr_affine": 30.124505737849645
+  }
+}
